@@ -1,10 +1,10 @@
 # Drive & Go — Privacy Notice
 
-**For users of the app**
+**For users of the app, for partners applying on our website, and for people asking to be notified of the launch**
 
-Effective from 21 November 2026 · Version 1.0.5
+Effective from 1 December 2026 · Version 1.0.6
 
-This notice explains what personal data we process when you use the Drive & Go app: why and for how long, who we share it with, and what rights you have. In this notice, "GDPR" means the European Union's General Data Protection Regulation (Regulation (EU) 2016/679). This notice is also available in Hungarian (Adatkezelési tájékoztató).
+This notice explains what personal data we process when you use the Drive & Go app: why and for how long, who we share it with, and what rights you have. Section 13 covers partner applications sent on our website (drivengo.hu) and requests to be notified when the app launches. In this notice, "GDPR" means the European Union's General Data Protection Regulation (Regulation (EU) 2016/679). This notice is also available in Hungarian (Adatkezelési tájékoztató).
 
 ## 1. Who processes your data?
 
@@ -72,15 +72,18 @@ Your phone number, licence plate and country code, and billing details (section 
 
 | Processor | What we use it for | Where it processes the data |
 |---|---|---|
-| **Supabase Pte. Ltd.** (Singapore) | database and sign-in: the app's data is stored here | in the European Union (Frankfurt); the provider may also access it from outside the EEA |
-| **Render Services, Inc.** (USA) | running our server, the server log (section 3, row M) | also in the USA |
+| **Supabase Pte. Ltd.** (Singapore) | database and sign-in: the app's data, and the applications and sign-ups sent on our website (section 13), are stored here | in the European Union (Frankfurt); the provider may also access it from outside the EEA |
+| **Render Services, Inc.** (USA) | running our server, the server log (section 3, row M); our server also receives the website's forms (section 13) | also in the USA |
 | **Stripe Payments Europe, Limited** (Ireland) | payments, saved cards, refunds and payment receipts | also in the USA (Stripe, LLC) |
 | **650 Industries, Inc.** (Expo, USA) | delivering notifications (the text of the notification, for example the Partner's name and the expected time, the order and notification identifiers) and updating the app (your phone's random identifier and IP address) | USA |
 | **Functional Software, Inc.** (Sentry, USA) | error reports: from your phone only with your consent (row N), from the server when an error occurs (row M) | in the European Union and the USA |
 | **Mapbox, Inc.** (USA) | during an active order, calculating your expected arrival time from your location and the Partner's location, without your name or order identifier | USA |
-| **Google Cloud EMEA Limited** (Ireland) | customer service e-mail (support@drivengo.hu) | also outside the EEA (Google LLC, USA) |
+| **Google Cloud EMEA Limited** (Ireland) | customer service e-mail (support@drivengo.hu) and the team's company e-mail, for example the notification about a partner application (section 13.1) | also outside the EEA (Google LLC, USA) |
+| **Vercel Inc.** (USA) | serving our website (drivengo.hu); partner applications and sign-ups reach our server through it (section 13) | also in the USA |
+| **Trello, Inc.** (Atlassian, USA) | the team's task manager: the team gets a card here about each partner application (section 13.1) | also in the USA |
+| **Plus Five Five, Inc.** (Resend, USA) | delivering e-mails: the app's e-mails (for example the order confirmation, the e-mail about your order's status and the data export), the confirmation of a partner application and the notification to the team (section 13.1), and the launch notification if we also send it with Resend (section 13.2) | also in the USA |
 
-The data export and sign-in related e-mails (for example password reset) are delivered to you by an e-mail delivery provider.
+Sign-in related e-mails (for example password reset) are delivered to you by an e-mail delivery provider.
 
 **6.2. Other providers that receive data while the app works.** **Apple** (Apple Distribution International Limited, Ireland) provides Sign in with Apple, the delivery of notifications and Live Activities — a Live Activity shows the order status, the expected time, the Partner's name and your licence plate — and the map (Apple Maps). If you have switched on ad measurement, Apple also provides its built-in ad measurement and the Apple Ads campaign lookup (section 3, row Q). If the app offers Google sign-in and you choose it, **Google** (Google Ireland Limited) receives data for signing in. They process this under their own privacy terms.
 
@@ -90,7 +93,7 @@ The data export and sign-in related e-mails (for example password reset) are del
 
 **7.1.** You can ask for **access** to your data, for it to be **rectified** or **erased**, or for its processing to be **restricted**, and you can ask for the data you provided in a machine-readable format (**data portability**).
 
-**7.2. RIGHT TO OBJECT.** You can object at any time, on grounds relating to your particular situation, to processing based on legitimate interest (section 3, rows G, L and M). We then stop processing the data, unless there are compelling legitimate grounds that override your interests, rights and freedoms, or the data is needed to establish, exercise or defend legal claims.
+**7.2. RIGHT TO OBJECT.** You can object at any time, on grounds relating to your particular situation, to processing based on legitimate interest (section 3, rows G, L and M; sections 13.1 and 13.3). We then stop processing the data, unless there are compelling legitimate grounds that override your interests, rights and freedoms, or the data is needed to establish, exercise or defend legal claims.
 
 **7.3. You can withdraw your consent at any time** — consent to usage statistics, error reports and ad measurement (on iPhone: “Meta ad measurement”, on the web: “Ad measurement”) in the app under Profile → Privacy & data → Privacy choices, or by writing to support@drivengo.hu; the tracking permission under iPhone Settings → Privacy & Security → Tracking, and location and notification permissions also in your phone's (iOS) Settings. If you switch off ad measurement, we send no further signals to Meta, the app passes no further values to Apple's ad measurement, on the web we no longer note where you came from, and we delete the campaign data stored on our server (section 3, row R). If you only deny tracking on your iPhone, we send no further signals to Meta, but Apple's ad measurement (row Q) keeps working until you switch the switch off, because it needs no tracking permission. Withdrawal does not affect the lawfulness of earlier processing.
 
@@ -132,3 +135,31 @@ The app itself does not set cookies. We store the following on your phone:
 **If you use the app on the web, in a browser,** we store in your browser's local storage (localStorage) the data needed for the app to work (for example your sign-in, the content of your cart and your settings), your consent choice and, if you have switched on ad measurement, the flags above and the link's campaign tags until you sign in (row R). In the browser tab's temporary storage (sessionStorage) we note only when we last reloaded the page automatically after a faulty update. On the web, Stripe's software library (Stripe.js) starts when the page loads, for payments; Stripe may also use its own cookies and similar technologies to prevent fraud. Stripe's cookie policy explains this: stripe.com/legal/cookies-policy.
 
 The Drive & Go legal and support web pages do not use cookies and do not track visitors; the hosting provider serving the website may log visitors' IP addresses for security purposes.
+
+## 13. Partner applications and launch notifications on our website
+
+Sections 1–12 cover users of the app. This section covers two forms on the drivengo.hu website: the partner application and the notification that the app has launched. The controller is again Jonatan Kft. (section 1).
+
+**13.1. Partner application** (drivengo.hu/en/apply, in Hungarian drivengo.hu/jelentkezes)
+
+- **Whose data:** the person who applies on behalf of a business to become a partner (the contact person).
+- **What data:** the type, name and address of the business; whether the business's staff can bring the order out to the car; the contact person's name, role, e-mail address and phone number; the note; the language of the form and the time it was sent. During the review we also record where the application stands, who decided on it and when, and, if it is rejected, the reason. The name of the business and the contact person's name and e-mail address are required: without them we cannot accept the application. We do not ask for any personal data in the note that the application does not need.
+- **What we use it for:** to review the application and to contact the applicant about a partnership, including when a partnership only becomes possible later. The applicant is not added to any mailing list.
+- **Legal basis:** if someone applies in their own name (for example as a sole trader): steps taken at their request before entering into a contract — GDPR Article 6(1)(b). If someone applies as the contact person of a company or other organisation: legitimate interest — GDPR Article 6(1)(f). The legitimate interest is ours and the applying business's: that we can review the application and discuss the partnership with the contact person. This can be objected to under section 7.2.
+- **Who receives it:** the application reaches our server (Render) through Vercel, which serves our website, and is stored in our database (Supabase). The team gets a card about it in its task manager (Trello) and an e-mail in its company mailbox (Google), and the applicant gets a confirmation e-mail; the e-mails are delivered by Resend. These companies are our processors (section 6.1); transfers outside the EEA are covered by section 6.3.
+- **How long we keep it:** if the applicant becomes our partner, until the end of the partnership; if not, for 12 months from the day the application was sent. This applies to every copy of the application: the data stored in the database, the Trello card and the e-mails. Erasure can also be requested earlier (section 7.1).
+
+**13.2. Notification that the app has launched** (drivengo.hu/en/customers, in Hungarian drivengo.hu/vasarloknak)
+
+If you ask on the website to be told when the app is available:
+
+- **What data:** your e-mail address and the time you signed up.
+- **What we use it for:** to e-mail you once, when the app is available. We send nothing else to this address.
+- **Legal basis:** your consent — GDPR Article 6(1)(a); section 6(1) of Act XLVIII of 2008 on the basic requirements and certain restrictions of commercial advertising activities. You give your consent by entering your e-mail address and pressing the “Notify me” button.
+- **Who receives it:** Vercel, which serves our website, our server (Render) and our database (Supabase); the notification e-mail is delivered to you by our e-mail delivery provider (Resend) or our company e-mail (Google) (section 6.1).
+- **How long we keep it:** until the notification is sent, but for no longer than 12 months from the day you signed up; then we delete it.
+- **Unsubscribing:** you can withdraw your consent at any time, without giving reasons and free of charge. Write to support@drivengo.hu, or by post to 2011 Budakalász, Tulipán utca 23., Hungary. We then delete your e-mail address without delay. Withdrawal does not affect the lawfulness of the processing before it.
+
+**13.3. IP address.** For both forms, we use the sender's IP address to filter out abuse: based on it, we limit how many times per minute the form can be sent from one address. Legal basis: legitimate interest — GDPR Article 6(1)(f): protecting the service from mass, automated submissions. The server log is covered by section 3, row M; Vercel, which serves the website, may log the traffic for security purposes.
+
+**13.4. Rights.** The rights in sections 7.1 and 7.2 apply here too. Requests can be sent to support@drivengo.hu, and we answer them within the time limit in section 7.4. Complaints and remedies: section 8.
