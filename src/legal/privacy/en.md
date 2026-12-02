@@ -2,7 +2,7 @@
 
 **For users of the app, for partners applying on our website, and for people asking to be notified of the launch**
 
-Effective from 1 December 2026 · Version 1.0.6
+Effective from 2 December 2026 · Version 1.0.6
 
 This notice explains what personal data we process when you use the Drive & Go app: why and for how long, who we share it with, and what rights you have. Section 13 covers partner applications sent on our website (drivengo.hu) and requests to be notified when the app launches. In this notice, "GDPR" means the European Union's General Data Protection Regulation (Regulation (EU) 2016/679). This notice is also available in Hungarian (Adatkezelési tájékoztató).
 

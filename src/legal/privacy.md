@@ -2,7 +2,7 @@
 
 **Az alkalmazás felhasználóinak, valamint a weboldalunkon jelentkező partnereknek és az indulási értesítést kérőknek**
 
-Hatályos: 2026. december 1-jétől · Verzió: 1.0.6
+Hatályos: 2026. december 2-ától · Verzió: 1.0.6
 
 Ez a tájékoztató elmondja, milyen személyes adatodat kezeljük, amikor a Drive & Go alkalmazást használod: miért és meddig, kinek adjuk át, és milyen jogaid vannak. A weboldalunkon (drivengo.hu) beküldött partnerjelentkezésről és az alkalmazás indulásáról szóló értesítésről a 13. pont szól. A tájékoztatóban a „GDPR” az Európai Unió általános adatvédelmi rendelete ((EU) 2016/679 rendelet). A tájékoztató angolul is elérhető.
 
