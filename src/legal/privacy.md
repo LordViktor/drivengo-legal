@@ -1,10 +1,10 @@
 # Drive & Go — Adatkezelési tájékoztató
 
-**Az alkalmazás felhasználóinak**
+**Az alkalmazás felhasználóinak, valamint a weboldalunkon jelentkező partnereknek és az indulási értesítést kérőknek**
 
-Hatályos: 2026. november 21-től · Verzió: 1.0.5
+Hatályos: 2026. december 2-ától · Verzió: 1.0.6
 
-Ez a tájékoztató elmondja, milyen személyes adatodat kezeljük, amikor a Drive & Go alkalmazást használod: miért és meddig, kinek adjuk át, és milyen jogaid vannak. A tájékoztatóban a „GDPR” az Európai Unió általános adatvédelmi rendelete ((EU) 2016/679 rendelet). A tájékoztató angolul is elérhető.
+Ez a tájékoztató elmondja, milyen személyes adatodat kezeljük, amikor a Drive & Go alkalmazást használod: miért és meddig, kinek adjuk át, és milyen jogaid vannak. A weboldalunkon (drivengo.hu) beküldött partnerjelentkezésről és az alkalmazás indulásáról szóló értesítésről a 13. pont szól. A tájékoztatóban a „GDPR” az Európai Unió általános adatvédelmi rendelete ((EU) 2016/679 rendelet). A tájékoztató angolul is elérhető.
 
 ## 1. Ki kezeli az adataidat?
 
@@ -72,15 +72,18 @@ A telefonszám, a rendszám és az országjelzés, valamint a számlázási adat
 
 | Adatfeldolgozó | Mire használjuk | Hol kezeli az adatot |
 |---|---|---|
-| **Supabase Pte. Ltd.** (Szingapúr) | adatbázis és belépés: az alkalmazás adatai itt tárolódnak | az Európai Unióban (Frankfurt); a szolgáltató az EGT-n kívülről is hozzáférhet |
-| **Render Services, Inc.** (USA) | a szerverünk üzemeltetése, a szerver naplója (3. pont, M sor) | az USA-ban is |
+| **Supabase Pte. Ltd.** (Szingapúr) | adatbázis és belépés: az alkalmazás adatai, valamint a weboldalon beküldött jelentkezések és feliratkozások (13. pont) itt tárolódnak | az Európai Unióban (Frankfurt); a szolgáltató az EGT-n kívülről is hozzáférhet |
+| **Render Services, Inc.** (USA) | a szerverünk üzemeltetése, a szerver naplója (3. pont, M sor); a weboldal űrlapjait is a szerverünk fogadja (13. pont) | az USA-ban is |
 | **Stripe Payments Europe, Limited** (Írország) | a fizetés, a mentett kártyák, a visszatérítések és a fizetési nyugta | az USA-ban is (Stripe, LLC) |
 | **650 Industries, Inc.** (Expo, USA) | az értesítések kézbesítése (az értesítés szövege, például a Partner neve és a várható idő, a rendelés és az értesítés azonosítója) és az alkalmazás frissítése (a telefon véletlenszerű azonosítója és IP-címe) | USA |
 | **Functional Software, Inc.** (Sentry, USA) | hibajelentések: a telefonodról csak a hozzájárulásoddal (N sor), a szerverről hiba esetén (M sor) | az Európai Unióban és az USA-ban |
 | **Mapbox, Inc.** (USA) | aktív rendelés alatt a várható érkezési idő kiszámítása a helyedből és a Partner helyéből, a neved és a rendelésed azonosítója nélkül | USA |
-| **Google Cloud EMEA Limited** (Írország) | az ügyfélszolgálati levelezés (support@drivengo.hu) | az EGT-n kívül is (Google LLC, USA) |
+| **Google Cloud EMEA Limited** (Írország) | az ügyfélszolgálati levelezés (support@drivengo.hu) és a csapat céges levelezése, például a partnerjelentkezésekről szóló értesítés (13.1. pont) | az EGT-n kívül is (Google LLC, USA) |
+| **Vercel Inc.** (USA) | a weboldalunk (drivengo.hu) kiszolgálása; a partnerjelentkezés és a feliratkozás ezen keresztül jut el a szerverünkre (13. pont) | az USA-ban is |
+| **Trello, Inc.** (Atlassian, USA) | a csapat feladatkezelője: a partnerjelentkezésekről itt kap kártyát a csapat (13.1. pont) | az USA-ban is |
+| **Plus Five Five, Inc.** (Resend, USA) | e-mailek kézbesítése: az alkalmazás e-mailjei (például a rendelés visszaigazolása, a rendelés állapotáról szóló e-mail és az adatexport), a partnerjelentkezés visszaigazolása és a csapatnak szóló értesítés (13.1. pont), valamint az indulási értesítés, ha azt is vele küldjük (13.2. pont) | az USA-ban is |
 
-Az adatexportot és a belépéssel kapcsolatos e-maileket (például jelszó-visszaállítás) e-mail-kézbesítő szolgáltató juttatja el hozzád.
+A belépéssel kapcsolatos e-maileket (például jelszó-visszaállítás) e-mail-kézbesítő szolgáltató juttatja el hozzád.
 
 **6.2. Más szolgáltatók, akik az alkalmazás működése közben adatot kapnak.** Az **Apple** (Apple Distribution International Limited, Írország) az Apple-belépést, az értesítések és az élő tevékenységek (Live Activity) kézbesítését — az élő tevékenység a rendelés állapotát, a várható időt, a Partner nevét és a rendszámodat mutatja —, valamint a térképet (Apple Térkép) biztosítja. Ha a hirdetésmérést bekapcsoltad, az Apple a beépített hirdetésmérést és az Apple Ads-kampány visszakeresését is biztosítja (3. pont, Q sor). Ha az alkalmazás felajánlja a Google-belépést, és azt választod, a **Google** (Google Ireland Limited) a belépéshez kap adatot. Ők ezt a saját adatkezelési feltételeik szerint kezelik.
 
@@ -90,7 +93,7 @@ Az adatexportot és a belépéssel kapcsolatos e-maileket (például jelszó-vis
 
 **7.1.** Kérheted, hogy **hozzáférj** az adataidhoz, **helyesbítsük**, **töröljük** vagy **korlátozzuk** a kezelésüket, és kérheted az általad megadott adatokat géppel olvasható formában (**adathordozhatóság**).
 
-**7.2. TILTAKOZÁS.** A jogos érdeken alapuló adatkezelés (3. pont, G, L és M sor) ellen bármikor tiltakozhatsz a saját helyzeteddel kapcsolatos okból. Ilyenkor az adatot tovább nem kezeljük, kivéve, ha olyan kényszerítő erejű jogos ok indokolja, amely elsőbbséget élvez az érdekeiddel, jogaiddal és szabadságaiddal szemben, vagy ha az adat jogi igény előterjesztéséhez, érvényesítéséhez vagy védelméhez kell.
+**7.2. TILTAKOZÁS.** A jogos érdeken alapuló adatkezelés (3. pont, G, L és M sor; 13.1. és 13.3. pont) ellen bármikor tiltakozhatsz a saját helyzeteddel kapcsolatos okból. Ilyenkor az adatot tovább nem kezeljük, kivéve, ha olyan kényszerítő erejű jogos ok indokolja, amely elsőbbséget élvez az érdekeiddel, jogaiddal és szabadságaiddal szemben, vagy ha az adat jogi igény előterjesztéséhez, érvényesítéséhez vagy védelméhez kell.
 
 **7.3. A hozzájárulásodat bármikor visszavonhatod** — a használati statisztikához, a hibajelentéshez és a hirdetésméréshez (iPhone-on: „Meta-hirdetésmérés”, a weben: „Hirdetésmérés”) adottat az alkalmazásban, a Profil → Adatvédelem → Adatvédelmi beállítások alatt, vagy a support@drivengo.hu címre írt levéllel; a követési engedélyt az iPhone Beállítások → Adatvédelem és biztonság → Követés menüpontjában, a helymeghatározás és az értesítések engedélyét szintén a telefonod (iOS) Beállításaiban. Ha a hirdetésmérést kikapcsolod, a Metának több jelzést nem küldünk, az alkalmazás az Apple hirdetésmérésének sem ad át több értéket, a weben nem jegyezzük fel, honnan érkeztél, és a szerverünkön tárolt kampányadatodat töröljük (3. pont, R sor). Ha csak a követést tiltod le az iPhone-on, a Metának több jelzést nem küldünk, az Apple hirdetésmérése (Q sor) viszont a kapcsoló kikapcsolásáig működik, mert ahhoz nem kell követési engedély. A visszavonás nem érinti a korábbi adatkezelés jogszerűségét.
 
@@ -132,3 +135,31 @@ Az alkalmazás maga nem állít be sütit. A telefonodon a következőket tárol
 **Ha az alkalmazást a weben, böngészőben használod,** a böngésződ helyi tárhelyén (localStorage) tároljuk a működéshez szükséges adatokat (például a bejelentkezésedet, a kosarad tartalmát és a beállításaidat), a hozzájárulási választásodat, és ha a hirdetésmérést bekapcsoltad, a fenti jelzőket, valamint a link kampányjelöléseit a bejelentkezésedig (R sor). A böngészőlap ideiglenes tárhelyén (sessionStorage) csak azt jegyezzük fel, mikor töltöttük újra automatikusan az oldalt egy hibás frissítés után. A weben a fizetéshez a Stripe programkönyvtára (Stripe.js) az oldal betöltésekor elindul; a Stripe a saját sütijeit és hasonló technológiáit a csalások megelőzésére is használhatja. Erről a Stripe sütiszabályzata szól: stripe.com/legal/cookies-policy.
 
 A Drive & Go jogi és ügyfélszolgálati weboldalai nem használnak sütit, és nem követik a látogatókat; a weboldalt kiszolgáló tárhelyszolgáltató a látogatók IP-címét biztonsági célból naplózhatja.
+
+## 13. Partnerjelentkezés és indulási értesítés a weboldalon
+
+Az 1–12. pont az alkalmazás felhasználóira vonatkozik. Ez a pont a drivengo.hu weboldal két űrlapjáról szól: a partnerjelentkezésről és az alkalmazás indulásáról szóló értesítésről. Az adatkezelő itt is a Jonatan Kft. (1. pont).
+
+**13.1. Partnerjelentkezés** (drivengo.hu/jelentkezes, angolul drivengo.hu/en/apply)
+
+- **Kinek az adatai:** azé, aki egy üzlet nevében partnernek jelentkezik (a kapcsolattartóé).
+- **Milyen adatok:** az üzlet típusa, neve és címe; az, hogy az üzlet munkatársa ki tudja-e vinni a rendelést az autóhoz; a kapcsolattartó neve, beosztása, e-mail-címe és telefonszáma; a megjegyzés; az űrlap nyelve és a beküldés ideje. Az elbíráláskor azt is rögzítjük, hol tart a jelentkezés, ki és mikor döntött róla, és elutasításkor az okot. Kötelező megadni az üzlet nevét, a kapcsolattartó nevét és e-mail-címét: ezek nélkül a jelentkezést nem tudjuk fogadni. A megjegyzésben nem kérünk a jelentkezéshez nem szükséges személyes adatot.
+- **Mire használjuk:** a jelentkezés elbírálására és a kapcsolatfelvételre a partnerségről, akkor is, ha a partnerség csak később válik lehetővé. Hírlevél-listára a jelentkező nem kerül fel.
+- **Jogalap:** ha valaki a saját nevében (például egyéni vállalkozóként) jelentkezik: a szerződés megkötése előtt, az ő kérésére tett lépések — GDPR 6. cikk (1) b). Ha egy cég vagy más szervezet kapcsolattartójaként jelentkezik: jogos érdek — GDPR 6. cikk (1) f). A jogos érdek a miénk és a jelentkező üzleté: hogy a jelentkezést elbírálhassuk, és a partnerségről a kapcsolattartóval egyeztethessünk. Ez ellen a 7.2. pont szerint lehet tiltakozni.
+- **Kik kapják meg:** a jelentkezés a weboldalunkat kiszolgáló Vercelen át a szerverünkre (Render) érkezik, és az adatbázisunkban (Supabase) tároljuk. A csapat a feladatkezelőjében (Trello) kártyát, a céges postafiókjába (Google) e-mailt kap róla, a jelentkező pedig visszaigazoló e-mailt; az e-maileket a Resend kézbesíti. Ezek a cégek az adatfeldolgozóink (6.1. pont); az EGT-n kívüli adattovábbításról a 6.3. pont szól.
+- **Meddig őrizzük:** ha a jelentkezőből partnerünk lesz, a partnerkapcsolat végéig; ha nem, a beküldéstől számított 12 hónapig. Ez a jelentkezés minden példányára vonatkozik: az adatbázisban tárolt adatra, a Trello-kártyára és az e-mailekre. A törlést korábban is lehet kérni (7.1. pont).
+
+**13.2. Értesítés az alkalmazás indulásáról** (drivengo.hu/vasarloknak, angolul drivengo.hu/en/customers)
+
+Ha a weboldalon kéred, hogy szóljunk, amikor az alkalmazás elérhető:
+
+- **Milyen adat:** az e-mail-címed és a feliratkozás ideje.
+- **Mire használjuk:** hogy egyszer, e-mailben megírjuk, amikor az alkalmazás elérhető. Más levelet erre a címre nem küldünk.
+- **Jogalap:** a hozzájárulásod — GDPR 6. cikk (1) a); a gazdasági reklámtevékenység alapvető feltételeiről és egyes korlátairól szóló 2008. évi XLVIII. törvény 6. § (1) bekezdése. A hozzájárulásodat azzal adod meg, hogy beírod az e-mail-címedet, és megnyomod az „Értesítést kérek” gombot.
+- **Kik kapják meg:** a weboldalunkat kiszolgáló Vercel, a szerverünk (Render) és az adatbázisunk (Supabase); az értesítő e-mailt az e-mail-kézbesítő szolgáltatónk (Resend) vagy a céges levelezésünk (Google) juttatja el hozzád (6.1. pont).
+- **Meddig őrizzük:** az értesítés kiküldéséig, de legfeljebb a feliratkozástól számított 12 hónapig; utána töröljük.
+- **Leiratkozás:** a hozzájárulásodat bármikor, indoklás nélkül és ingyen visszavonhatod. Írj a support@drivengo.hu címre, vagy postán a 2011 Budakalász, Tulipán utca 23. címre. Ilyenkor az e-mail-címedet haladéktalanul töröljük. A visszavonás nem érinti a korábbi adatkezelés jogszerűségét.
+
+**13.3. IP-cím.** Mindkét űrlapnál a beküldő IP-címét a visszaélések kiszűrésére használjuk: ez alapján korlátozzuk, hányszor lehet egy címről percenként beküldeni az űrlapot. Jogalap: jogos érdek — GDPR 6. cikk (1) f): a szolgáltatás védelme a tömeges, automatikus beküldéstől. A szerver naplójáról a 3. pont M sora szól; a weboldalt kiszolgáló Vercel a forgalmat biztonsági célból naplózhatja.
+
+**13.4. Jogok.** A 7.1. és a 7.2. pontban írt jogok itt is megilletik az érintettet. A kérelmet a support@drivengo.hu címen lehet beadni, és a 7.4. pontban írt határidőn belül válaszolunk rá. Panasz és jogorvoslat: 8. pont.
